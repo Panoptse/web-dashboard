@@ -5,7 +5,7 @@
     "express": "4.17.1",
     "lodash": "4.17.15",
     "jsonwebtoken": "8.5.1",
-    "ejs": "3.1.6",
+    "ejs": "5.0.2",
     "minimist": "1.2.5",
     "axios": "0.21.1",
     "react": "18.2.0",
